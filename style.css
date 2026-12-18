@@ -1,0 +1,394 @@
+#box1{
+    border: 3px solid #172554;
+    height: 190px;
+    background-color: #172554;
+}
+
+#box2{
+     padding-left: 10px;
+     padding-top: 19px;
+     font-size: 27px;
+     color: aliceblue;
+
+}
+small{
+    color:gainsboro;
+    font-size: 20px;
+}
+.box3{
+     text-decoration: double;
+     text-align: right;
+     padding-right:25px;
+     padding-bottom: 20px;
+     font-size: 20px;
+}
+.box3 a{
+       color:white;
+}
+ a:hover{
+     color: red;
+ }
+
+header input{
+    width:95%;
+    padding:12px;
+    border-radius: 6px;
+    font-size: 20px;
+}
+header input:focus{
+    background-color: bisque;
+}
+
+#BOX4{
+    background-color: #1E3A8A;
+    border: 2px solid #1E3A8A;
+    height: 40PX;
+}
+
+nav{
+    word-spacing: 390px;
+    text-align: center;
+    padding: 3px;
+    color: white;
+}
+a{
+    color:whitesmoke;
+    text-decoration: none;
+}
+nav a:hover{
+    color: red;
+}
+
+
+#box5{
+     border: 2px solid #dbeafe;
+     height: 200px;
+     background-color: #dbeafe;
+
+}
+
+h2{
+    text-align: center;
+    COLOR:#172554;
+    margin-bottom: 12PX;
+}
+
+p{
+    text-align: center;
+    font-size: 20PX;
+    color: grey;
+    margin-bottom: 15PX;
+}
+
+H5{
+    text-align: center;
+    font-size: 23PX;
+    color:#15803D;
+    margin-bottom: 15PX;
+}
+
+
+button{
+    background-color:#1d4e;
+    color:white;
+    border-radius: 18px;
+    border: 3px solid #1d4e;;
+}
+button:hover{
+    color:red;
+    background-color:white;
+}
+#title{
+     text-align:center;
+     margin-bottom: 25px;
+     color:#172554;
+     font-size: 28px;
+}
+
+#box6{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:100px;
+    padding:40px;
+    margin-top: 30px;
+}
+
+#product1{
+     position: absolute;
+     font-size: 40px;
+    top:820px;
+    left: 90px;
+}
+#prod1{
+    position:absolute;
+    top:80px;
+    color:rgb(63, 62, 62);
+    
+}
+#prodb1{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:200px;
+    font-size: 20px;
+}
+
+#box7{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:700px;
+    padding:40px;
+    margin-top: 30px;
+}
+
+#product2{
+    position: absolute;
+    font-size: 40px;
+    top:820px;
+    left: 700px;
+}
+
+#prod2{
+    position:absolute;
+    top:80px;
+    color:rgb(63, 62, 62);
+    
+}
+#prob2{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:200px;
+    font-size: 20px;
+}
+
+#box8{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:1300px;
+    padding:40px;
+    margin-top: 30px;
+}
+#product3{
+    position: absolute;
+    font-size: 40px;
+    top:820px;
+    left: 1300px;
+}
+#prod3{
+    position:absolute;
+    top:80px;
+    color:rgb(63, 62, 62);
+    
+}
+#prob3{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:200px;
+    font-size: 20px;
+}
+
+#box9{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:100px;
+    top: 1100px;
+    padding:40px;
+    margin-top: 30px;
+}
+
+#product4{
+    position: absolute;
+    font-size: 40px;
+    top:1400px;
+    left: 100px;
+}
+#prod4{
+    position:absolute;
+    top:110px;
+    color:rgb(63, 62, 62);
+    
+}
+#prob4{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:230px;
+    font-size: 20px;
+}
+
+#box10{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:700px;
+    top: 1100px;
+    padding:40px;
+    margin-top: 30px;
+    
+}
+#product5{
+    position: absolute;
+    font-size: 40px;
+    top:1400px;
+    left: 700px;
+}
+#prod5{
+    position:absolute;
+    top:110px;
+    color:rgb(63, 62, 62);
+    
+}
+#prob5{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:230px;
+    font-size: 20px;
+}
+
+h3{
+    color:grey;
+}
+#box11{
+    border:3px solid whitesmoke;
+    height:200px;
+    width: 300px;
+    border-radius: 30px;
+    position: absolute;
+    left:1300px;
+    top: 1100px;
+    padding:40px;
+    margin-top: 30px;
+}
+#product6{
+    position: absolute;
+    font-size: 40px;
+    top:1400px;
+    left: 1300px;
+}
+#prod6{
+    position:absolute;
+    top:110px;
+    color:rgb(63, 62, 62);
+    
+}
+#prob6{
+    color:whitesmoke;
+    background-color:black;
+    border: black;
+    position: absolute;
+    top:230px;
+    font-size: 20px;
+}
+
+#box12{
+    border:2px solid #f59e0b;
+    height: 200px;
+    width:99%;
+    position: absolute;
+    top: 1700px;
+   border-radius: 30px;
+    background-color:#fef3c7;
+    
+}
+
+#offer1{
+    font-size: 40px;
+    position: absolute;
+    left: 850px;
+}
+#offer2{
+    text-align: center;
+    font-size: 30px;
+    color:grey;
+    position: absolute;
+    right:690px;
+    top:80px;
+}
+#offer2:hover{
+    color:#f59e0b;
+}
+#offer1:hover{
+    color:red;
+}
+#box13{
+    border: 3px solid #172554;
+    height: 300px;
+    width: 100%;
+    background-color: #172554;
+    position: absolute;
+    top: 1950px;
+}
+
+
+#contact{
+    text-align: center;
+    position: relative;
+    left:40px;
+}
+#c1{
+    font-size: 30px;
+    color: whitesmoke;
+}
+#h1{
+    font-weight: bolder;
+    font-size: 40px;
+    color: aliceblue;
+    position:relative;
+    top:20px;
+}
+
+#h1:hover{
+    color:dodgerblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* #box1{
+    border:3px solid black;
+    height: 400px;
+    width: 250px;
+    background-color:antiquewhite;
+    margin:20px;
+    
+}
+#box2{
+    border: 3px solid wheat;
+    height:250px;
+    width:150px;
+    margin:30px 40px 30px 40px; */
